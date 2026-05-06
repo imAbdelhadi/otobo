@@ -403,6 +403,7 @@ SKIP:
             it      => "olasz",
             ja      => "jap\xE1n",
             ko      => "koreai",
+            ku      => "kurd",
             lt      => "litv\xE1n",
             lv      => "lett",
             mk      => "maced\xF3n",
