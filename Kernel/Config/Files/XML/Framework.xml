@@ -168,6 +168,7 @@
                 <Item Key="it" Translatable="1">Italian</Item>
                 <Item Key="ja" Translatable="1">Japanese</Item>
                 <Item Key="ko" Translatable="1">Korean</Item>
+                <Item Key="ku" Translatable="1">Kurdish</Item>
                 <Item Key="lt" Translatable="1">Lithuanian</Item>
                 <Item Key="lv" Translatable="1">Latvian</Item>
                 <Item Key="mk" Translatable="1">Macedonian</Item>
@@ -226,6 +227,7 @@
                 <Item Key="it">Italiano</Item>
                 <Item Key="ja">日本語</Item>
                 <Item Key="ko">한국어</Item>
+                <Item Key="ku">کوردی</Item>
                 <Item Key="lt">Lietuvių kalba</Item>
                 <Item Key="lv">Latvijas</Item>
                 <Item Key="mk">Mакедонски</Item>

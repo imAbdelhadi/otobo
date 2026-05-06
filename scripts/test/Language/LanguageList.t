@@ -37,5 +37,7 @@ my $LanguageObject = $Kernel::OM->Get('Kernel::Language');
 
 my %LanguageList = $LanguageObject->LanguageList;
 ok( scalar %LanguageList >= 50, 'at least 50 languages' );
+ok( exists $LanguageList{ku}, 'Kurdish is available in the language list' );
+like( $LanguageList{ku}, qr/Kurdish|kurd/i, 'Kurdish language label is present' );
 
 done_testing;
